@@ -1,8 +1,8 @@
 {
-  "versionCode": 44,
-  "versionName": "3.5.0",
-  "title": "Bản Cập Nhật Huy Cá v3.5.0 - Sửa Triệt Để Xem Bóng Đá Trực Tiếp (HLS Full HD + BLV Tiếng Việt)",
-  "changelog": "1. Sửa triệt để lỗi không xem được các trận bóng đá đang LIVE (Ngoại Hạng Anh, Cúp C1, La Liga, Serie A, Bundesliga...) trên cả 5 nền tảng (Web, Android TV, Điện thoại Android, LG webOS và Windows).\n2. Loại bỏ hoàn toàn 3 tên miền đã chết (thapcamtv.to, xoilac-tv.college, vebotv.live) và lỗi gán nhầm mọi trận sang True Premier Football 1 HD.\n3. Tích hợp động cơ trực tiếp bóng đá thời gian thực (/api/football_live + api.gvapi.cc): hiển thị đúng tên BLV Tiếng Việt & số luồng HD cho từng trận, phát trực tiếp luồng HLS .m3u8 độ trễ thấp (2s) ngay trong trình phát gốc không quảng cáo (HLS.js & ExoPlayer).\n4. Kiểm thử thực tế phát trực tiếp trận Manchester United vs Brentford thành công 100% trên Playwright và Giả lập Android TV/Mobile.",
+  "versionCode": 45,
+  "versionName": "3.5.1",
+  "title": "Bản Cập Nhật Huy Cá v3.5.1 - Sửa Triệt Để Phim Ngắn AI Cinema, Bỏ Nháy Lịch Thi Đấu & Ưu Tiên ĐT Việt Nam",
+  "changelog": "1. Sửa triệt để lỗi xem Phim Ngắn AI Cinema trên cả 5 nền tảng: nâng cấp YouTube InnerTube lên phiên bản ANDROID 21.12.38 & 20.48.35 thay thế phiên bản 20.03.35 vừa bị YouTube ngừng hỗ trợ.\n2. Xóa bỏ hoàn toàn lỗi vòng lặp video.onerror khiến màn hình đen khi chuyển sang máy chủ dự phòng trên Web/Windows/LG webOS.\n3. Khắc phục hiện tượng nháy lịch thi đấu cũ (LIVE_MATCHES) khi vừa mở Lịch Thi Đấu Bóng Đá.\n4. Tự động ưu tiên ghim các trận có Đội Tuyển Việt Nam (ĐTQG, U23/U22/U19, ĐT Nữ, AFF/ASEAN Cup, V-League) lên vị trí số 1 trên đầu Lịch Thi Đấu.",
   "apkUrl": "https://huyca.pages.dev/api/download?file=tv",
   "mobileApkUrl": "https://huyca.pages.dev/api/download?file=mobile",
   "tvApkUrl": "https://huyca.pages.dev/api/download?file=tv",
