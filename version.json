@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "3.4.9",
-  "title": "Bản Cập Nhật Huy Cá v3.4.9 - Chuốt Giao Diện Đa Nền Tảng & Cài Đặt Nhanh iOS / Smart TV",
-  "changelog": "1. Chuốt lại toàn bộ giao diện Web/PC/LG webOS theo chuẩn Design Engineering: sửa triệt để lỗi chữ nút Cài Đặt App tràn khung và rớt dòng, tăng line-height & anti-aliasing chống mất nét dấu tiếng Việt trên mọi màn hình (1440px, 1280px, 1024px, Mobile).\n2. Nâng cấp hộp thoại Cài Đặt Ứng Dụng thông minh: tự động nhận diện iPhone/iPad để hiện hướng dẫn 2 chạm trực quan kèm tải cấu hình Apple Web Clip (.mobileconfig), và nhận diện Smart TV để hiện mã QR + link rút gọn huyca.pages.dev/tv cho ứng dụng Downloader.\n3. Chuốt lại giao diện Android TV & Android Mobile: mở rộng kích thước & khoảng đệm nút nguồn/thể loại chống chạm viền, bật includeFontPadding chống mất dấu tiếng Việt, và tự động co giãn lưới tập phim theo độ dài tên tập.\n4. Đồng bộ phiên bản v3.4.9 và kiểm thử thực tế trên Playwright đa kích thước + Giả lập Android TV/Mobile.",
+  "versionCode": 44,
+  "versionName": "3.5.0",
+  "title": "Bản Cập Nhật Huy Cá v3.5.0 - Sửa Triệt Để Xem Bóng Đá Trực Tiếp (HLS Full HD + BLV Tiếng Việt)",
+  "changelog": "1. Sửa triệt để lỗi không xem được các trận bóng đá đang LIVE (Ngoại Hạng Anh, Cúp C1, La Liga, Serie A, Bundesliga...) trên cả 5 nền tảng (Web, Android TV, Điện thoại Android, LG webOS và Windows).\n2. Loại bỏ hoàn toàn 3 tên miền đã chết (thapcamtv.to, xoilac-tv.college, vebotv.live) và lỗi gán nhầm mọi trận sang True Premier Football 1 HD.\n3. Tích hợp động cơ trực tiếp bóng đá thời gian thực (/api/football_live + api.gvapi.cc): hiển thị đúng tên BLV Tiếng Việt & số luồng HD cho từng trận, phát trực tiếp luồng HLS .m3u8 độ trễ thấp (2s) ngay trong trình phát gốc không quảng cáo (HLS.js & ExoPlayer).\n4. Kiểm thử thực tế phát trực tiếp trận Manchester United vs Brentford thành công 100% trên Playwright và Giả lập Android TV/Mobile.",
   "apkUrl": "https://huyca.pages.dev/api/download?file=tv",
   "mobileApkUrl": "https://huyca.pages.dev/api/download?file=mobile",
   "tvApkUrl": "https://huyca.pages.dev/api/download?file=tv",
