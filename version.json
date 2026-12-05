@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "3.5.4",
-  "title": "Bản Cập Nhật Huy Cá v3.5.4 - Khôi Phục Giao Diện Ổn Định & Sửa Triệt Để Lỗi Phát + Chặn Quảng Cáo convertv9 / Nguồn C",
-  "changelog": "1. Khôi phục giao diện trình phát ổn định v3.5.2 trên tất cả các nền tảng, sửa dứt điểm lỗi đứng hình ở giây 0s và lỗi bufferSeekOverHole trên bản Web.\n2. Nâng cấp bộ lọc quảng cáo HLS đa tầng (xóa 100% convertv8/v9/v10, /v9/, và đảo quảng cáo Discontinuity VOD) trên cả KKPhim, Anime và Nguồn C.\n3. Tăng cường khiên bảo vệ Nguồn C: gắn sandbox chống popup chuyển tab, cập nhật stream-guard-7 và chặn quảng cáo WebView2 trên Windows PC.",
+  "versionCode": 49,
+  "versionName": "3.5.5",
+  "title": "Bản Cập Nhật Huy Cá v3.5.5 - Sửa Triệt Để Lỗi Tua Đứng Hình, Chạm Mobile & Chặn Quảng Cáo Nguồn C",
+  "changelog": "1. Sửa triệt để lỗi khựng phim ở phút thứ 3 và lỗi tua đến nơi nhưng đứng hình không chạy bằng cách bảo toàn thẻ #EXT-X-DISCONTINUITY duy nhất tại điểm cắt quảng cáo, thêm step=0.01 và chống giật/nghẽn XHR khi kéo thanh tua.\n2. Khắc phục lỗi chạm màn hình trên điện thoại bị ẩn UI ngay lập tức: chạm 1 lần hiện đầy đủ điều khiển trong 4.5 giây để thao tác thoải mái trước khi tự ẩn.\n3. Tăng cường chặn quảng cáo TVC VAST giải mã runtime trên Nguồn C và chuẩn hóa khớp tên/năm chính xác 100% sang nguồn VIP HLS.",
   "apkUrl": "https://huyca.pages.dev/api/download?file=tv",
   "mobileApkUrl": "https://huyca.pages.dev/api/download?file=mobile",
   "tvApkUrl": "https://huyca.pages.dev/api/download?file=tv",
