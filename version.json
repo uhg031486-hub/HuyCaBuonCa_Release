@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
-  "versionName": "3.5.3",
-  "title": "Bản Cập Nhật Huy Cá v3.5.3 - Tối Ưu Trình Phát Cinema Pro 60fps & Đồng Bộ Cả 5 Nền Tảng",
-  "changelog": "1. Tối ưu trạng thái vào xem phim trên cả 5 nền tảng (Web, Windows, LG webOS, Android Mobile & Android TV Box): vào phim tràn viền 100%, màn hình chờ tải thông minh kèm nền poster mờ & vòng xoay mượt.\n2. Nâng cấp thanh tua phim 60fps không giật nhảy và hỗ trợ vuốt ngang / kéo chuột / bấm D-Pad tua trực tiếp trên màn hình kèm HUD hiển thị thời gian & độ lệch.\n3. Đồng bộ ngăn kéo danh sách tập kính mờ cạnh phải, cụm nút điều khiển trung tâm (-10s / Play / +10s), thẻ gợi ý tập tiếp theo và giao diện Lịch Thi Đấu Bóng Đá chuẩn Web trên Android TV & Mobile.",
+  "versionCode": 48,
+  "versionName": "3.5.4",
+  "title": "Bản Cập Nhật Huy Cá v3.5.4 - Khôi Phục Giao Diện Ổn Định & Sửa Triệt Để Lỗi Phát + Chặn Quảng Cáo convertv9 / Nguồn C",
+  "changelog": "1. Khôi phục giao diện trình phát ổn định v3.5.2 trên tất cả các nền tảng, sửa dứt điểm lỗi đứng hình ở giây 0s và lỗi bufferSeekOverHole trên bản Web.\n2. Nâng cấp bộ lọc quảng cáo HLS đa tầng (xóa 100% convertv8/v9/v10, /v9/, và đảo quảng cáo Discontinuity VOD) trên cả KKPhim, Anime và Nguồn C.\n3. Tăng cường khiên bảo vệ Nguồn C: gắn sandbox chống popup chuyển tab, cập nhật stream-guard-7 và chặn quảng cáo WebView2 trên Windows PC.",
   "apkUrl": "https://huyca.pages.dev/api/download?file=tv",
   "mobileApkUrl": "https://huyca.pages.dev/api/download?file=mobile",
   "tvApkUrl": "https://huyca.pages.dev/api/download?file=tv",
