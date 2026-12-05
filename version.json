@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "3.5.2",
-  "title": "Bản Cập Nhật Huy Cá v3.5.2 - Lọc Sạch Lịch Bóng Đá: Tập Trung Ngoại Hạng Anh, Cúp C1 & Đội Tuyển Việt Nam",
-  "changelog": "1. Lọc sạch 100% các giải bóng đá nhỏ, cúp phụ và giải CLB nội địa khỏi Lịch Thi Đấu Bóng Đá trên cả 5 nền tảng.\n2. Chỉ hiển thị các trận cầu tâm điểm: Đội Tuyển Quốc Gia & Đội Trẻ Việt Nam (ưu tiên #1), Ngoại Hạng Anh (English Premier League), Cúp C1 Châu Âu (UEFA Champions League) cùng nhóm giải VĐQG hàng đầu châu Âu.\n3. Đồng bộ lịch thi đấu Ngoại Hạng Anh & Cúp C1 sắp diễn ra kết hợp luồng trực tiếp .m3u8 BLV Tiếng Việt siêu mượt.",
+  "versionCode": 47,
+  "versionName": "3.5.3",
+  "title": "Bản Cập Nhật Huy Cá v3.5.3 - Tối Ưu Trình Phát Cinema Pro 60fps & Đồng Bộ Cả 5 Nền Tảng",
+  "changelog": "1. Tối ưu trạng thái vào xem phim trên cả 5 nền tảng (Web, Windows, LG webOS, Android Mobile & Android TV Box): vào phim tràn viền 100%, màn hình chờ tải thông minh kèm nền poster mờ & vòng xoay mượt.\n2. Nâng cấp thanh tua phim 60fps không giật nhảy và hỗ trợ vuốt ngang / kéo chuột / bấm D-Pad tua trực tiếp trên màn hình kèm HUD hiển thị thời gian & độ lệch.\n3. Đồng bộ ngăn kéo danh sách tập kính mờ cạnh phải, cụm nút điều khiển trung tâm (-10s / Play / +10s), thẻ gợi ý tập tiếp theo và giao diện Lịch Thi Đấu Bóng Đá chuẩn Web trên Android TV & Mobile.",
   "apkUrl": "https://huyca.pages.dev/api/download?file=tv",
   "mobileApkUrl": "https://huyca.pages.dev/api/download?file=mobile",
   "tvApkUrl": "https://huyca.pages.dev/api/download?file=tv",
