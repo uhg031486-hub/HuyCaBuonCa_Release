@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "3.5.6",
-  "title": "Bản Cập Nhật Huy Cá v3.5.6 - Chuẩn Hóa AI Cinema YouTube, Chặn Quảng Cáo Safari/webOS & Nguồn C",
-  "changelog": "1. Sửa lỗi Phim Ngắn → Nguồn AI Cinema trên điện thoại bị nhảy sang nguồn khác và lọc sạch hoạt hình dài 10-17 tiếng: chỉ giữ phim ngắn AI YouTube chuẩn 15 phút – 6 tiếng, phát trực tiếp không bị lỗi 404.\n2. Vá lỗi iPhone/iPad Safari & LG webOS phát HLS gốc bỏ qua bộ lọc M3U8: định tuyến qua Proxy sạch quảng cáo, gắn nhãn rõ VIP HLS Sạch QC vs Nguồn C Embed và tăng cường chặn TVC sớm trên Windows/Android/TV.\n3. Đồng bộ phiên bản preview-player trên Cloudflare Pages lên v3.5.6.",
+  "versionCode": 51,
+  "versionName": "3.5.7",
+  "title": "Bản Cập Nhật Huy Cá v3.5.7 - UI Mobile Giữ Đủ 5 Giây, Tự Vượt Treo Âm Thanh PC & Chặn TVC Nguồn C",
+  "changelog": "1. Điện thoại chạm 1 lần hiện UI điều khiển & thanh tua ngay tức thì, giữ đủ 5 giây và bảo vệ vùng thanh tua/nút bấm không bị tự ẩn nhầm.\n2. Tự động phát hiện lỗi treo Windows Audio (Audiosrv/audiodg) khiến trình duyệt đứng khung hình ở giây 0.2s để video tiếp tục chạy kèm cảnh báo hướng dẫn.\n3. Tiêm hook chặn TVC streamc.xyz sớm ở onPageStarted và mở rộng bộ lọc TVC trên Mobile, TV và Windows.",
   "apkUrl": "https://huyca.pages.dev/api/download?file=tv",
   "mobileApkUrl": "https://huyca.pages.dev/api/download?file=mobile",
   "tvApkUrl": "https://huyca.pages.dev/api/download?file=tv",
