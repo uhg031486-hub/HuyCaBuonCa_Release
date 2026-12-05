@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
-  "versionName": "3.5.5",
-  "title": "Bản Cập Nhật Huy Cá v3.5.5 - Sửa Triệt Để Lỗi Tua Đứng Hình, Chạm Mobile & Chặn Quảng Cáo Nguồn C",
-  "changelog": "1. Sửa triệt để lỗi khựng phim ở phút thứ 3 và lỗi tua đến nơi nhưng đứng hình không chạy bằng cách bảo toàn thẻ #EXT-X-DISCONTINUITY duy nhất tại điểm cắt quảng cáo, thêm step=0.01 và chống giật/nghẽn XHR khi kéo thanh tua.\n2. Khắc phục lỗi chạm màn hình trên điện thoại bị ẩn UI ngay lập tức: chạm 1 lần hiện đầy đủ điều khiển trong 4.5 giây để thao tác thoải mái trước khi tự ẩn.\n3. Tăng cường chặn quảng cáo TVC VAST giải mã runtime trên Nguồn C và chuẩn hóa khớp tên/năm chính xác 100% sang nguồn VIP HLS.",
+  "versionCode": 50,
+  "versionName": "3.5.6",
+  "title": "Bản Cập Nhật Huy Cá v3.5.6 - Chuẩn Hóa AI Cinema YouTube, Chặn Quảng Cáo Safari/webOS & Nguồn C",
+  "changelog": "1. Sửa lỗi Phim Ngắn → Nguồn AI Cinema trên điện thoại bị nhảy sang nguồn khác và lọc sạch hoạt hình dài 10-17 tiếng: chỉ giữ phim ngắn AI YouTube chuẩn 15 phút – 6 tiếng, phát trực tiếp không bị lỗi 404.\n2. Vá lỗi iPhone/iPad Safari & LG webOS phát HLS gốc bỏ qua bộ lọc M3U8: định tuyến qua Proxy sạch quảng cáo, gắn nhãn rõ VIP HLS Sạch QC vs Nguồn C Embed và tăng cường chặn TVC sớm trên Windows/Android/TV.\n3. Đồng bộ phiên bản preview-player trên Cloudflare Pages lên v3.5.6.",
   "apkUrl": "https://huyca.pages.dev/api/download?file=tv",
   "mobileApkUrl": "https://huyca.pages.dev/api/download?file=mobile",
   "tvApkUrl": "https://huyca.pages.dev/api/download?file=tv",
