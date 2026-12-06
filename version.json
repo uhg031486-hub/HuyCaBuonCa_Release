@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "3.5.7",
-  "title": "Bản Cập Nhật Huy Cá v3.5.7 - UI Mobile Giữ Đủ 5 Giây, Tự Vượt Treo Âm Thanh PC & Chặn TVC Nguồn C",
-  "changelog": "1. Điện thoại chạm 1 lần hiện UI điều khiển & thanh tua ngay tức thì, giữ đủ 5 giây và bảo vệ vùng thanh tua/nút bấm không bị tự ẩn nhầm.\n2. Tự động phát hiện lỗi treo Windows Audio (Audiosrv/audiodg) khiến trình duyệt đứng khung hình ở giây 0.2s để video tiếp tục chạy kèm cảnh báo hướng dẫn.\n3. Tiêm hook chặn TVC streamc.xyz sớm ở onPageStarted và mở rộng bộ lọc TVC trên Mobile, TV và Windows.",
+  "versionCode": 52,
+  "versionName": "3.5.8",
+  "title": "Bản Cập Nhật Huy Cá v3.5.8 - Đồng Bộ 100% Lịch Bóng Đá & Proxy Chuẩn Web",
+  "changelog": "1. Đồng bộ 100% mục Lịch Thi Đấu & Bóng Đá (/api/football_live, 4 server BLV chuẩn Web) trên Android Mobile và Android TV.\n2. Định tuyến luồng HLS bóng đá qua Cloudflare Proxy (/api/proxy) với chuỗi fallback tự động và sửa triệt để lỗi nhảy về kênh ON Cine.\n3. Phát trực tiếp server Web bóng đá ngay trong WebView nội bộ trên TV không bật trình duyệt ngoài.\n4. Đồng bộ giao diện Web ẩn sạch 100% UI sau 5 giây kèm chạm giữa màn hình gọi lại điều khiển trên Windows/webOS/Tizen.",
   "apkUrl": "https://huyca.pages.dev/api/download?file=tv",
   "mobileApkUrl": "https://huyca.pages.dev/api/download?file=mobile",
   "tvApkUrl": "https://huyca.pages.dev/api/download?file=tv",
