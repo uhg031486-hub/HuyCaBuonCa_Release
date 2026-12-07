@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "3.5.8",
-  "title": "Bản Cập Nhật Huy Cá v3.5.8 - Đồng Bộ 100% Lịch Bóng Đá & Proxy Chuẩn Web",
-  "changelog": "1. Đồng bộ 100% mục Lịch Thi Đấu & Bóng Đá (/api/football_live, 4 server BLV chuẩn Web) trên Android Mobile và Android TV.\n2. Định tuyến luồng HLS bóng đá qua Cloudflare Proxy (/api/proxy) với chuỗi fallback tự động và sửa triệt để lỗi nhảy về kênh ON Cine.\n3. Phát trực tiếp server Web bóng đá ngay trong WebView nội bộ trên TV không bật trình duyệt ngoài.\n4. Đồng bộ giao diện Web ẩn sạch 100% UI sau 5 giây kèm chạm giữa màn hình gọi lại điều khiển trên Windows/webOS/Tizen.",
+  "versionCode": 53,
+  "versionName": "3.6.0",
+  "title": "Bản Cập Nhật Huy Cá v3.6.0 - Đồng Bộ Đa Nền Tảng, Sửa Proxy & Phụ Đề",
+  "changelog": "1. Sửa triệt để định tuyến proxy (/api/proxy -> getAppProxyUrl) cho cả Windows, localhost, LG webOS và Samsung Tizen (file://).\n2. Sửa lỗi timestamp phụ đề SRT->VTT, kiểm tra mở Quick Zapping trong auto-hide, điều hướng D-Pad khi ẩn controls, và bổ sung phím Samsung Tizen (10009, 10252).\n3. Đồng bộ tìm kiếm NguonC, ẩn sạch 100% UI sau 5 giây trên Native & WebView (Mobile/TV), Audio-Clock Stall Guard và chặn TVC Nguồn C.\n4. Đồng bộ phiên bản v3.6.0 (versionCode = 53) trên toàn bộ 6 nền tảng.",
   "apkUrl": "https://huyca.pages.dev/api/download?file=tv",
   "mobileApkUrl": "https://huyca.pages.dev/api/download?file=mobile",
   "tvApkUrl": "https://huyca.pages.dev/api/download?file=tv",
